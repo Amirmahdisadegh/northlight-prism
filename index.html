@@ -1,0 +1,120 @@
+<!doctype html><html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Northlight / Prism | Photo Booth Rentals in Canada</title>
+<meta name="description" content="Find a photo booth for your wedding, brand launch or party in Canada. Explore nine photo and video experiences, design a photo strip and plan your event.">
+<meta name="theme-color" content="#090719"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="story.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="star" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0C22 15 25 18 40 20C25 22 22 25 20 40C18 25 15 22 0 20C15 18 18 15 20 0Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 9h20M2 15h20"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 16v5h16v-5"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7 5v14M17 5v14"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+</defs></svg>
+<header id="nav">
+<a class="brand" href="#home" aria-label="Northlight home"></a>
+<nav class="glass" aria-label="Main"><a href="#booths">Experiences</a><a href="#gallery">Gallery</a><a href="#details">Packages</a><a href="#faq">FAQ</a></nav>
+<button class="btn white" data-book>Check availability <i data-i="up"></i></button>
+<button class="glass round menu" aria-label="Open menu" aria-expanded="false"><i data-i="menu"></i></button>
+</header>
+<main>
+<section id="home" aria-label="Northlight photo booth story">
+<div id="pin">
+ <div id="aura"></div>
+ <div class="orbitStage" id="stage">
+  <canvas id="stardust" aria-hidden="true"></canvas>
+  <button class="object" aria-label="Open the lens and reveal a photo">
+   <img id="still" src="assets/orbit.webp" alt="Northlight chrome camera with a violet lens" fetchpriority="high">
+   <canvas id="optic" aria-hidden="true"></canvas>
+  </button>
+  <div class="sparkle" aria-hidden="true"></div>
+  <div class="prints" aria-label="Featured photographs">
+   <div class="paper"></div>
+   <button class="print" aria-label="Open wedding photo"><img alt="Wedding in a shower of petals"></button>
+   <button class="print" aria-label="Open party photo"><img alt="Friends with a mirror ball"></button>
+   <button class="print" aria-label="Open studio portrait"><img alt="Black and white portrait"></button>
+   <div class="signature">✦ NORTHLIGHT</div>
+  </div>
+  <canvas id="grain" aria-hidden="true"></canvas>
+ </div>
+ <div class="storycopy">
+  <div class="label"><b class="on"></b> Photo booth rentals <span></span> Canada</div>
+  <div class="storytext">
+   <div class="chapter">
+    <h1>The life of<br><em>the party.</em><i data-i="star"></i></h1>
+    <p>Photo and video booths for weddings, brand launches and nights worth remembering.</p>
+    <div class="storyrow"><button class="btn pearl" data-find>Find my booth <i data-i="up"></i></button><button class="btn glass film" data-reel><i data-i="play"></i> Highlights</button></div>
+   </div>
+   <div class="chapter" inert>
+    <h2>One flash.<br><em>Pure joy.</em></h2>
+    <p>Step inside the booth. Try a different finish and watch the same shot take on a new mood.</p>
+    <div class="storyrow"><button class="btn pearl" id="tryPhoto">Try a filter <i data-i="focus"></i></button><button class="btn glass" id="moreShots">More photos <i data-i="arrow"></i></button></div>
+   </div>
+   <div class="chapter" inert>
+    <h2>Pick your<br><em>favourites.</em></h2>
+    <p>Choose three photos from the gallery. Give each its own look and take home a digital strip.</p>
+    <div class="storyrow"><button class="btn pearl" id="makeStrip">Create a strip <i data-i="plus"></i></button><button class="btn glass" id="previewStrip">See a sample <i data-i="arrow"></i></button></div>
+   </div>
+   <div class="chapter" inert>
+    <h2>Make it<br><em>your night.</em></h2>
+    <p>Pick a date to start planning your event. You can review every detail before sharing.</p>
+    <form id="quickDate" class="glass"><label>Event date<input type="date" aria-label="Choose event date" required></label><button class="btn pearl">Plan my event <i data-i="up"></i></button></form>
+   </div>
+  </div>
+ </div>
+ <div class="controls">
+  <button id="step" class="label"><span class="glass round"><i data-i="arrow"></i></span><span>Scroll to explore</span></button>
+  <div class="timeline glass" role="group" aria-label="Story chapters">
+   <button id="playStory" aria-label="Play story"><i data-i="play"></i></button>
+   <span id="num">01</span>
+   <div class="segments">
+    <button aria-label="Camera" aria-current="step"></button>
+    <button aria-label="First photograph"></button>
+    <button aria-label="Photo collection"></button>
+    <button aria-label="Photo strip and date"></button>
+   </div><span>04</span>
+  </div>
+  <a id="skip" href="#booths">Explore booths <i data-i="up"></i></a>
+ </div>
+</div>
+</section>
+<div class="press"><small class="label">In good company</small><b>✳ Forme</b><b>Maison<span>46</span></b><b>◩ ARC & CO</b><b>Studio <em>June</em></b><b>O R B I T</b></div>
+<section id="booths" class="wrap section">
+<div class="title"><div><div class="label"><i data-i="star"></i> The collection</div><h2>Find your <em>kind of fun.</em></h2></div>
+<p>Pick your event to see our favourites, or explore all nine experiences.</p></div>
+<div class="pills filters" role="group" aria-label="Filter experiences by event"></div>
+<div id="grid"></div>
+<div class="match"><span><i data-i="focus"></i> Want a personal match?</span><button class="btn dark" data-find>Take the 3-question quiz <i data-i="arrow"></i></button></div>
+</section>
+<section id="gallery" class="section night">
+<div class="wrap title"><div><div class="label"><i data-i="star"></i> The gallery</div><h2>Keep the <em>good bits.</em></h2></div><button class="glass btn" id="studio"><i data-i="focus"></i> Make a photo strip</button></div>
+<div class="rail" aria-label="Photo gallery"></div>
+<div class="row mid"><button class="round glass prev" aria-label="Previous photos"><i data-i="arrow"></i></button><span class="label">Tap a frame to open</span><button class="round glass next" aria-label="Next photos"><i data-i="arrow"></i></button></div>
+<div class="wrap quotes"><div class="stars" aria-label="5 stars">★★★★★</div><div aria-live="polite" id="quote"></div><div class="dots"></div></div>
+</section>
+<section class="wrap section" id="details">
+<div class="label"><i data-i="star"></i> Packages & extras</div><h2>From first click <em>to last dance.</em></h2>
+<div class="steps">
+<article><small class="label">01 / Plan</small><h3>Pick a date.</h3><p>Tell us where and when. We’ll confirm availability and put together a quote.</p></article>
+<article><small class="label">02 / Personalise</small><h3>Make it yours.</h3><p>Choose your backdrop and photo layout. We’ll match the colours to your invitations or brand.</p></article>
+<article><small class="label">03 / Celebrate</small><h3>Enjoy the night.</h3><p>We set up and host. Guests share instantly, and you get the full gallery the next day.</p></article>
+</div>
+<div class="extras"><div class="keycover"><div class="key"><img src="assets/glam.webp" alt="Black and white photo keychain concept"><small>NORTHLIGHT ✦</small></div><span class="label glass">Custom photo keychains</span></div>
+<div class="opts"><h3>Little things <em>to keep.</em></h3><p>Every package includes setup, a host, unlimited sessions, digital sharing and a private gallery. Choose any extras for your quote.</p>
+<div id="addons"></div><button class="btn dark" data-book>Build my package <i data-i="up"></i></button></div></div>
+</section>
+<section id="faq" class="wrap section"><div><div class="label"><i data-i="star"></i> FAQ</div><h2>Good to <em>know.</em></h2></div><div class="faqs"></div></section>
+</main>
+<footer class="night"><div class="wrap"><div class="label"><i data-i="star"></i> Let’s get this party started</div>
+<h2>Save <em>the date.</em></h2><button class="btn pearl" data-book>Check availability <i data-i="up"></i></button>
+<div class="end"><a class="brand" href="#home" aria-label="Northlight home"></a><small>Design concept · Sample clients and reviews · No live bookings</small><a href="#home">Back to top ↑</a></div></div></footer>
+<dialog id="modal" aria-label="Northlight"><button class="close round glass" aria-label="Close"><i data-i="cross"></i></button><div id="content"></div></dialog>
+<div id="flash"></div>
+<script src="site.js"></script><script src="story.js"></script></body></html>
