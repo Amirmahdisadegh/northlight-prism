@@ -3,7 +3,7 @@
 const home=el('home'),pin=el('pin'),stage=el('stage'),orb=$('.object'),optic=el('optic'),grain=el('grain'),
  ctx=grain.getContext('2d'),dust=el('stardust'),dc=dust.getContext('2d'),panels=$$('.chapter'),buttons=$$('.segments button'),
  photos=$$('.print'),prints=$('.prints'),paper=$('.paper'),sign=$('.signature'),play=el('playStory'),step=el('step'),quick=el('quickDate');
-const low=location.search.includes('lite')||navigator.connection?.saveData||navigator.deviceMemory<=2||navigator.hardwareConcurrency<=2;
+const low=location.search.includes('lite')||location.search.includes('static')||navigator.connection?.saveData||navigator.deviceMemory<=2||navigator.hardwareConcurrency<=2;
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(x,a)),smooth=(a,b,x)=>{let q=clamp((x-a)/(b-a));return q*q*(3-2*q)},mix=(a,b,x)=>a+(b-a)*x;
 let seed=34961;
 function random(){seed=(seed*16807)%2147483647;return seed/2147483647}

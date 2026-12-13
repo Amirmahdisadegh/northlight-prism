@@ -3,7 +3,7 @@ const icon=n=>'<i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#'+n+'"
 $$('i[data-i]').forEach(i=>i.outerHTML=icon(i.dataset.i));
 const logo='<svg viewBox="0 0 44 44" aria-hidden="true">'+Array.from({length:10},(_,i)=>'<path transform="rotate('+i*36+' 22 22)" fill="currentColor" d="M21 1Q24 -1 27 2L24 15 18 19Z"/>').join('')+'</svg>Northlight';
 $$('.brand').forEach(b=>b.innerHTML=logo);
-const reduced=matchMedia('(prefers-reduced-motion: reduce)'),ease='cubic-bezier(.18,.85,.24,1)';
+const staticView=/[?&]static\b/.test(location.search),reduced=staticView?{matches:true,addEventListener(){}}:matchMedia('(prefers-reduced-motion: reduce)'),ease='cubic-bezier(.18,.85,.24,1)';
 const motion=(node,frames,ms=480,delay=0)=>!node.animate?{finished:Promise.resolve()}:node.animate(frames,{duration:reduced.matches?1:ms,easing:ease,delay:reduced.matches?0:delay,fill:'backwards'});
 function rise(node,delay=0){motion(node,[{opacity:0,translate:'0 22px',filter:'blur(5px)'},{opacity:1,translate:'0 0',filter:'none'}],600,delay)}
 const photo=k=>'assets/'+k+'.webp', two=n=>('0'+n).slice(-2);
